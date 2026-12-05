@@ -16,6 +16,6 @@ I'm Stéphane, Junior Full-Stack Web Developer with professional experience in f
 ![](https://github-profile-trophy.vercel.app/?username=tsalajunior&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
-[![](https://komarev.com/ghpvc/?username=tsalajunior&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Hits](https://seeyoufarm.com)](https://seeyoufarm.com)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
