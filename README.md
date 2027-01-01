@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Stéphane, Junior Full-Stack Web Developer with professional experience in frontend development, responsive web design, and Python/Django backend development.<br>Skilled in HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS, and RESTful APIs. Experienced in translating UI/UX designs into responsive interfaces,<br>optimizing website performance, and integrating frontend applications with backend services. I am looking for international opportunities to contribute to realworld web development projects.<br><br>My last projects: https://github.com/tsalajunior/rent-tech-application<br><br>I'm still learning: QA Testing with Pytest, Python, Playwright, Postman, Jira
+I'm Stéphane, Junior Full-Stack Web Developer with professional experience in frontend development, responsive web design, and Python/Django backend development.<br>Skilled in HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS, and RESTful APIs. Experienced in translating UI/UX designs into responsive interfaces,<br>optimizing website performance, and integrating frontend applications with backend services. I am looking for international opportunities to contribute to realworld web development projects.<br><br>My last project: https://github.com/tsalajunior/enterprise-api-qa-dummyjson<br><br>I'm still learning: QA Testing with Pytest, Python, Playwright, Postman, Jira
 
 
 ## 🌐 Socials:
